@@ -1,0 +1,30 @@
+FoamFile { version 2.0; format ascii; class dictionary; object blockMeshDict; }
+
+scale 1;
+
+// Domain: x(-2585 to 5170), y(-500 to 500), z(0 to 258)
+vertices
+(
+    (-2585 -500 0)
+    (5170  -500 0)
+    (5170   500 0)
+    (-2585  500 0)
+    (-2585 -500 258)
+    (5170  -500 258)
+    (5170   500 258)
+    (-2585  500 258)
+);
+
+blocks
+(
+    hex (0 1 2 3 4 5 6 7) (150 60 40) simpleGrading (1 1 1)
+);
+
+boundary
+(
+    inlet  { type patch; faces ((0 4 7 3)); }
+    outlet { type patch; faces ((1 2 6 5)); }
+    ground { type wall;  faces ((0 1 2 3)); }
+    top    { type patch; faces ((4 5 6 7)); }
+    sides  { type patch; faces ((0 1 5 4)(3 7 6 2)); }
+);

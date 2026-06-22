@@ -1,0 +1,28 @@
+# Wavefront OBJ file written 2026-06-22T18:49:35
+o Untitled_normal_5
+
+# points : 8
+# faces  : 6
+# zones  : 1
+#   0  patch0  (nFaces: 6)
+
+# <points count="8">
+v 216.628 51.0234 0
+v 218.329 34.759 0
+v 224.482 35.4344 0
+v 222.58 51.6989 0
+v 232.945 52.6061 0
+v 234.581 36.775 0
+v 234.46 37.9081 0
+v 233.09 50.2509 0
+# </points>
+
+# <faces count="6">
+g patch0
+f 1 2 3
+f 1 3 4
+f 5 4 3
+f 3 6 7
+f 8 5 3
+f 3 7 8
+# </faces>
