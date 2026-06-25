@@ -22,39 +22,39 @@ FoamFile
     {
         type            patch;
         nFaces          2400;
-        startFace       1361980;
+        startFace       1076675;
     }
     outlet
     {
         type            patch;
         nFaces          2400;
-        startFace       1364380;
+        startFace       1079075;
     }
     ground
     {
         type            wall;
         inGroups        1(wall);
-        nFaces          12318;
-        startFace       1366780;
+        nFaces          9371;
+        startFace       1081475;
     }
     top
     {
         type            patch;
         nFaces          9000;
-        startFace       1379098;
+        startFace       1090846;
     }
     sides
     {
         type            patch;
         nFaces          12000;
-        startFace       1388098;
+        startFace       1099846;
     }
     buildings
     {
         type            wall;
         inGroups        1(wall);
-        nFaces          39322;
-        startFace       1400098;
+        nFaces          1884;
+        startFace       1111846;
     }
 )
 
