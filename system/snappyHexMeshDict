@@ -6,7 +6,7 @@ addLayers false;
 
 geometry
 {
-    Untitled.stl
+    bura.stl
     {
         type triSurfaceMesh;
         name buildings;
@@ -55,6 +55,8 @@ addLayersControls
     nRelaxIter 3;
     nSmoothSurfaceNormals 1;
     nSmoothNormals 3;
+    nSmoothScale        5;  
+    errorReduction      0.75; 
     nSmoothThickness 10;
     maxFaceThicknessRatio 0.5;
     maxThicknessToMedialRatio 0.3;
@@ -79,6 +81,8 @@ meshQualityControls
     errorReduction 0.75;
     nSmoothScale 4;
     minTriangleTwist -1;
+    maxBoundarySkewness 3.0;
+    maxInternalSkewness 3.5;
 }
 
 writeFlags ( scalarLevels layerSets layerFields );

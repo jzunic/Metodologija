@@ -18,5 +18,5 @@ SIMPLE
 relaxationFactors
 {
     fields  { p 0.2; }
-    equations { U 0.5; k 0.5; epsilon 0.5; }
+    equations { U 0.4; k 0.4; epsilon 0.4; }
 }
